@@ -11,6 +11,6 @@ job:
   build:
        runs-on: ubuntu-latest
        steps: 
-        -name: display
-        run: echo "hello"
+         - name: display
+           run: echo "hello"
         
