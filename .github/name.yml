@@ -1,0 +1,16 @@
+# github triggers -on(keyword)
+# push
+# pull request
+# workflow dispatch
+# schedule
+name:
+on:
+ push:
+  branches: [main]
+job:
+  build:
+       runs-on: ubuntu-latest
+       steps: 
+        -name: display
+        run: echo "hello"
+        
